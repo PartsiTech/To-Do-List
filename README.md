@@ -5,7 +5,7 @@ My To-Do-List with two versions (Simple version and Color-Changer version) and a
 **Live version:** https://partsitech.github.io/To-Do-List/
 
 ## What It Is:
-It's a list to remember the Tasks you want to do, Groceries we need to buy etc. With a Filter Tab to have everything organize and clean. You can **Edit** and **Delete** your tasks.
+It's a list to remember the tasks you want to do, groceries you need to buy etc. with a **Filter Tab** to have everything organized and clean. You can **Edit** and **Delete** your tasks.
 
 ## Features:
 - 🎨 **Color Changer** to choose your own color for your background or the color I chose.
